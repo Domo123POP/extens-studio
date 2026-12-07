@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>作品集 Portfolio｜曜影工作室 The Extens Studio</title>
+  <meta name="description" content="曜影工作室作品集：人像寫真、商業攝影、活動紀錄與創作者形象作品。">
+  <!-- 以下網址必須是完整網址（社群平台規定）；換網域時用全域取代 www.extens.studio -->
+  <link rel="canonical" href="https://www.extens.studio/works.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="曜影工作室 The Extens Studio">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:title" content="作品集 Portfolio｜曜影工作室 The Extens Studio">
+  <meta property="og:description" content="曜影工作室作品集：人像寫真、商業攝影、活動紀錄與創作者形象作品。">
+  <meta property="og:url" content="https://www.extens.studio/works.html">
+  <meta property="og:image" content="https://www.extens.studio/images/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="images/favicon-64.png" type="image/png" sizes="64x64">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <meta name="theme-color" content="#000000">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,200;0,300;0,400;1,200;1,300&family=Noto+Sans+TC:wght@300;400&display=swap">
+  <link rel="stylesheet" href="css/style.css?v=202612080052">
+  <script src="js/main.js?v=202612080052" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要內容</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="index.html" aria-label="曜影工作室 首頁">
+        <img class="logo-mark" src="images/logo.png" alt="" width="160" height="160">
+        <span class="logo__text"><span class="logo__zh">曜影工作室</span><span class="logo__en">The Extens Studio</span></span>
+      </a>
+      <button class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="開啟選單"><span></span><span></span></button>
+      <nav class="nav" id="site-nav" aria-label="主選單">
+        <ul>
+          <li><a href="index.html">首頁</a></li>
+          <li><a href="about.html">關於我們</a></li>
+          <li><a href="creators.html">創作者經營</a></li>
+          <li><a href="works.html" aria-current="page">作品集</a></li>
+          <li><a href="contact.html">聯絡我們</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="banner banner--page">
+      <div class="banner__img"><img src="images/hero.jpg" alt="" width="1920" height="1080" fetchpriority="high" decoding="async"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <img class="hero-logo" src="images/logo-hero.png" alt="" width="1200" height="1200" decoding="async">
+      <div class="banner__body wrap">
+        <div class="banner__intro"><p>每一張照片，都是一次與光的對話。</p></div>
+        
+        <div class="banner__bottom">
+          <h1 class="giant">portfolio</h1>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <!-- 分類按鈕：data-filter 對應作品的 data-category（可多個，用空格分開） -->
+        <div class="filters" role="group" aria-label="作品分類">
+          <button type="button" data-filter="all" aria-pressed="true">全部 ALL</button>
+          <button type="button" data-filter="portrait" aria-pressed="false">人像 PORTRAIT</button>
+          <button type="button" data-filter="commercial" aria-pressed="false">商業 COMMERCIAL</button>
+          <button type="button" data-filter="event" aria-pressed="false">活動 EVENT</button>
+          <button type="button" data-filter="creator" aria-pressed="false">創作者 CREATOR</button>
+        </div>
+        <!-- 新增作品：複製一個 <figure class="work"> 區塊，改 data-category、連結、圖片、標題 -->
+        <div class="works">
+          <figure class="work reveal" data-category="portrait">
+            <a href="works/project-01.html">
+              <div class="work__img"><img src="images/works/project-01.jpg" alt="【作品名稱一】 作品封面" width="960" height="1200" loading="lazy" decoding="async"></div>
+              <figcaption><span class="work__no">.01</span><h3>【作品名稱一】</h3><span class="tag">人像 PORTRAIT</span></figcaption>
+            </a>
+          </figure>
+          <figure class="work reveal" data-category="commercial">
+            <a href="works/project-01.html">
+              <div class="work__img"><img src="images/works/project-02.jpg" alt="【作品名稱二】 作品封面" width="960" height="1200" loading="lazy" decoding="async"></div>
+              <figcaption><span class="work__no">.02</span><h3>【作品名稱二】</h3><span class="tag">商業 COMMERCIAL</span></figcaption>
+            </a>
+          </figure>
+          <figure class="work reveal" data-category="creator">
+            <a href="works/project-01.html">
+              <div class="work__img"><img src="images/works/project-03.jpg" alt="【作品名稱三】 作品封面" width="960" height="1200" loading="lazy" decoding="async"></div>
+              <figcaption><span class="work__no">.03</span><h3>【作品名稱三】</h3><span class="tag">創作者 CREATOR</span></figcaption>
+            </a>
+          </figure>
+          <figure class="work reveal" data-category="event">
+            <a href="works/project-01.html">
+              <div class="work__img"><img src="images/works/project-04.jpg" alt="【作品名稱四】 作品封面" width="960" height="1200" loading="lazy" decoding="async"></div>
+              <figcaption><span class="work__no">.04</span><h3>【作品名稱四】</h3><span class="tag">活動 EVENT</span></figcaption>
+            </a>
+          </figure>
+          <figure class="work reveal" data-category="portrait">
+            <a href="works/project-01.html">
+              <div class="work__img"><img src="images/works/project-05.jpg" alt="【作品名稱五】 作品封面" width="960" height="1200" loading="lazy" decoding="async"></div>
+              <figcaption><span class="work__no">.05</span><h3>【作品名稱五】</h3><span class="tag">人像 PORTRAIT</span></figcaption>
+            </a>
+          </figure>
+          <figure class="work reveal" data-category="commercial">
+            <a href="works/project-01.html">
+              <div class="work__img"><img src="images/works/project-06.jpg" alt="【作品名稱六】 作品封面" width="960" height="1200" loading="lazy" decoding="async"></div>
+              <figcaption><span class="work__no">.06</span><h3>【作品名稱六】</h3><span class="tag">商業 COMMERCIAL</span></figcaption>
+            </a>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <img class="footer-logo" src="images/logo-hero.png" alt="" width="1200" height="1200" loading="lazy" decoding="async">
+      <div class="footer-top">
+        <ul>
+          <li><a href="index.html">首頁</a></li>
+          <li><a href="about.html">關於我們</a></li>
+          <li><a href="creators.html">創作者經營</a></li>
+          <li><a href="works.html">作品集</a></li>
+          <li><a href="contact.html">聯絡我們</a></li>
+        </ul>
+      </div>
+      <div class="footer-main">
+        <div class="footer-contact">
+          <div class="info">
+            <a href="mailto:sandy9720615@gmail.com">sandy9720615@gmail.com</a>
+            <a href="tel:+886988515901">0988 515 901</a>
+            <span class="muted">高雄市苓雅區成功一路232號20樓之6</span>
+          </div>
+        </div>
+      </div>
+      <p class="copyright">© <span data-year>2026</span> 曜影工作室 The Extens Studio</p>
+    </div>
+  </footer>
+</body>
+</html>
