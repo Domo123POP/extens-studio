@@ -9,16 +9,14 @@
 ```
 .
 ├── index.html            首頁
-├── works.html            作品集列表（含分類篩選）
-├── works/
-│   └── project-01.html   作品內頁範本（新增作品就複製這個檔）
+├── business.html         品牌合作（服務項目、流程、合作保障；作品因保密不公開）
 ├── creators.html         創作者經營
 ├── about.html            關於我們
 ├── contact.html          聯絡我們（Formspree 表單 + 地圖）
 ├── 404.html              找不到頁面
 ├── css/style.css         全站樣式（顏色、字體在最上方 :root）
-├── js/main.js            選單、捲動效果、作品篩選、表單送出
-├── images/               圖片（logo、favicon、社群預覽圖、橫幅、作品、服務）
+├── js/main.js            選單、捲動效果、表單送出
+├── images/               圖片（logo、favicon、社群預覽圖、主視覺、負責人照片）
 ├── favicon.ico
 ├── CNAME                 自訂網域（只有一行網域）
 ├── .nojekyll             告訴 GitHub Pages 不要用 Jekyll 處理
@@ -29,9 +27,9 @@
 
 ## 撰寫規則（很重要）
 
-1. **一律用相對路徑**：`css/style.css`、`images/works/a.jpg`、`works.html`。
+1. **一律用相對路徑**：`css/style.css`、`images/about.jpg`、`business.html`。
    不要用 `/css/style.css`（開頭有 `/`），否則在 `帳號.github.io/repo/` 底下會壞掉。
-   `works/` 資料夾內的頁面要用 `../` 回到上一層，例如 `../css/style.css`。
+   若之後在子資料夾內新增頁面，要用 `../` 回到上一層，例如 `../css/style.css`。
 2. **檔名一律小寫英文、數字、連字號**，例如 `wedding-2026.jpg`。
    Mac 不分大小寫，但 GitHub Pages 分，`Photo.JPG` 和 `photo.jpg` 是不同檔案。
 3. 以下幾處**必須用完整網址**（社群平台與搜尋引擎的規定），換網域時要一起改：
@@ -53,7 +51,7 @@ python3 -m http.server 8000
 ## 壓縮圖片
 
 ```bash
-bash tools/optimize-images.sh ~/Desktop/原圖 images/works 1600
+bash tools/optimize-images.sh ~/Desktop/原圖 images 1600
 ```
 
 最長邊縮到 1600px、轉 JPEG 品質 80、檔名自動轉小寫。也可以用線上工具 [Squoosh](https://squoosh.app/)。
@@ -146,7 +144,7 @@ git push -u origin main
 
 ### 7. 上線後檢查
 
-- [ ] 首頁、作品集、作品內頁、關於、聯絡頁都正常，圖片與樣式都有載入
+- [ ] 首頁、關於、創作者經營、品牌合作、聯絡頁都正常，圖片與樣式都有載入
 - [ ] 隨便打一個不存在的網址，會出現 404 頁
 - [ ] 表單送出後收得到信
 - [ ] 用 [Facebook 分享偵錯工具](https://developers.facebook.com/tools/debug/) 檢查分享預覽圖
@@ -158,16 +156,14 @@ git push -u origin main
 
 ```bash
 git add .
-git commit -m "新增作品：xxx"
+git commit -m "更新內容：xxx"
 git push
 ```
 
 約 1 分鐘後網站就會更新（瀏覽器若沒變化，按 `Cmd + Shift + R` 強制重新整理）。
 
-### 新增一個作品
+### 新增一個頁面
 
-1. 壓縮圖片放到 `images/works/`（例如 `project-07.jpg`）。
-2. 複製 `works/project-01.html` 為 `works/project-07.html`，修改內容。
-3. 在 `works.html` 複製一個 `<figure class="work">` 區塊，改連結、圖片、分類。
-4. 想放首頁精選就在 `index.html` 也加一個。
-5. 在 `sitemap.xml` 加一筆網址。
+1. 複製一個現有頁面（例如 `about.html`）改名，修改內容。
+2. 在每一頁的選單與頁尾加上連結。
+3. 在 `sitemap.xml` 加一筆網址。

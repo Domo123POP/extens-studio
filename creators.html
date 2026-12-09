@@ -24,8 +24,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,200;0,300;0,400;1,200;1,300&family=Noto+Sans+TC:wght@300;400&display=swap">
-  <link rel="stylesheet" href="css/style.css?v=202612080117">
-  <script src="js/main.js?v=202612080117" defer></script>
+  <link rel="stylesheet" href="css/style.css?v=202612100721">
+  <script src="js/main.js?v=202612100721" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">跳到主要內容</a>
@@ -42,7 +42,7 @@
           <li><a href="index.html">首頁</a></li>
           <li><a href="about.html">關於我們</a></li>
           <li><a href="creators.html" aria-current="page">創作者經營</a></li>
-          <li><a href="works.html">作品集</a></li>
+          <li><a href="business.html">品牌合作</a></li>
           <li><a href="contact.html">聯絡我們</a></li>
         </ul>
       </nav>
@@ -79,7 +79,7 @@
         <div class="steps">
           <div><b>01</b>不代聊，靠作品說話<p>我們不以代聊或情感話術換取短期收入。收入來自實實在在的作品與流量經營，人設不會崩，也沒有人情包袱。</p></div>
           <div><b>02</b>帳目透明<p>收入來源與經營數據清楚回報，創作者隨時掌握自己的帳號與收益，不必猜測、不必擔心。</p></div>
-          <div><b>03</b>收益多數屬於創作者<p>我們提供業界具競爭力的分潤方式，讓努力的成果大部分回到創作者手上。實際條件歡迎一對一洽談。</p></div>
+          <div><b>03</b>收益多數屬於創作者<p>我們與創作者是合作夥伴關係，提供業界具競爭力的分潤方式，讓努力的成果大部分回到創作者手上。實際條件歡迎一對一洽談。</p></div>
           <div><b>04</b>量身規劃，不畫大餅<p>依每位創作者的條件制定專屬策略。我們做事保守務實，只給做得到的承諾。</p></div>
         </div>
       </div>
@@ -128,16 +128,22 @@
           這個 ID 是公開的，不是密鑰；請勿放任何 API key 或密碼。
         -->
         <form class="form" data-form="contact" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-          <p class="full" style="margin:0">預約拍攝 / 合作洽詢：</p>
-          <label><span>姓名 NAME *</span><input type="text" name="name" autocomplete="name" required></label>
+          <p class="full" style="margin:0">專案洽詢 / 合作提案：</p>
+          <label><span>公司／品牌 COMPANY</span><input type="text" name="company" autocomplete="organization" placeholder="個人創作者可免填"></label>
+          <label><span>聯絡人 NAME *</span><input type="text" name="name" autocomplete="name" required></label>
           <label><span>電子郵件 E-MAIL *</span><input type="email" name="email" autocomplete="email" required></label>
           <label><span>電話 PHONE</span><input type="tel" name="phone" autocomplete="tel" placeholder="09xx xxx xxx"></label>
           <label><span>類型 TYPE</span>
             <select name="type">
-              <option>人像寫真</option><option>商業攝影</option><option>活動紀錄</option><option>創作者經營合作</option><option>其他</option>
+              <option>品牌形象拍攝</option><option>產品與電商攝影</option><option>企業活動紀錄</option><option>社群影像內容</option><option>創作者經營合作</option><option>其他</option>
             </select>
           </label>
-          <label class="span-2"><span>需求說明 MESSAGE *</span><textarea name="message" rows="1" required placeholder="日期、地點、預算、想要的風格…"></textarea></label>
+          <label><span>預算區間 BUDGET</span>
+            <select name="budget">
+              <option>尚未確定</option><option>NT$5 萬以下</option><option>NT$5–15 萬</option><option>NT$15–30 萬</option><option>NT$30 萬以上</option><option>不適用（創作者合作）</option>
+            </select>
+          </label>
+          <label class="full"><span>需求說明 MESSAGE *</span><textarea name="message" rows="1" required placeholder="專案內容、預計時程、影像用途…"></textarea></label>
           <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
           <input type="hidden" name="_subject" value="曜影工作室網站：新的洽詢">
           <div class="form__foot full">
@@ -162,7 +168,7 @@
           <li><a href="index.html">首頁</a></li>
           <li><a href="about.html">關於我們</a></li>
           <li><a href="creators.html">創作者經營</a></li>
-          <li><a href="works.html">作品集</a></li>
+          <li><a href="business.html">品牌合作</a></li>
           <li><a href="contact.html">聯絡我們</a></li>
         </ul>
       </div>
