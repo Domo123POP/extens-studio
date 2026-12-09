@@ -363,3 +363,11 @@ body { -webkit-tap-highlight-color: transparent; }
   .project-meta { grid-template-columns: 1fr 1fr; }
   .statement { margin-top: 3rem; }
 }
+
+/* 頁尾統一編號：電腦版接在版權後，手機版換行 */
+.copyright .taxid { margin-left: 1.5em; }
+.copyright .taxid::before { content: "｜"; margin-right: 1.5em; opacity: .5; }
+@media (max-width: 720px) {
+  .copyright .taxid { display: block; margin: .4em 0 0; }
+  .copyright .taxid::before { content: none; }
+}
