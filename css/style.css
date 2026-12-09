@@ -371,3 +371,91 @@ body { -webkit-tap-highlight-color: transparent; }
   .copyright .taxid { display: block; margin: .4em 0 0; }
   .copyright .taxid::before { content: none; }
 }
+
+/* =====================================================================
+   iPhone / 手機排版（720px 以下）
+   重點：留白有節奏、小字不擠、裝飾不搶內容
+   ===================================================================== */
+@media (max-width: 720px) {
+  :root { --pad: 1.5rem; }
+  body { font-size: 15px; line-height: 1.9; letter-spacing: .04em; }
+  p { margin-bottom: 1.1em; }
+  .section { padding-block: 4.5rem; }
+  .label { font-size: 10.5px; letter-spacing: .28em; margin-bottom: 1rem; }
+  .big { font-size: 2.6rem; line-height: 1.08; }
+
+  /* 主視覺：logo 退成背景紋理，文字有呼吸空間，大字不被切 */
+  .hero-logo { opacity: .08; left: 62%; top: 40%; width: 170vw; }
+  .banner--page { height: 72svh; min-height: 520px; }
+  .banner__body { padding-bottom: 1.75rem; }
+  .banner .giant { font-size: 20vw; margin-bottom: 0; line-height: .95; }
+  .banner__intro { max-width: 19em; margin-bottom: 2.25rem; font-size: 13.5px; line-height: 1.9; }
+  .banner__intro .big-link { font-size: 20px; margin-bottom: 1.1rem; }
+  .banner__sub { font-size: 9.5px; letter-spacing: .2em; margin-bottom: .75rem; }
+
+  /* 區塊標題：連結一律放在標題下方 */
+  .section-head { flex-direction: column; align-items: flex-start; gap: 1.1rem; margin-bottom: 2.5rem; }
+  .intro { gap: 1.75rem; }
+
+  /* 條列（01–04）：數字在左、文字在右，不再一個數字佔一大塊 */
+  .steps > div {
+    display: grid; grid-template-columns: 2.75rem 1fr; column-gap: .75rem;
+    padding: 1.75rem 0; font-size: 16px; line-height: 1.5; letter-spacing: .06em;
+  }
+  .steps b { grid-row: span 2; font-size: 1.6rem; margin: 0; line-height: 1; color: #888; }
+  .steps p { grid-column: 2; margin-top: .6rem; font-size: 14px; line-height: 1.85; letter-spacing: .03em; }
+  .light .steps b { color: #999; }
+
+  /* 成果數字 */
+  .stat { padding: 2.25rem 0; }
+  .stat b { font-size: 3.4rem; }
+  .stat__unit { font-size: 11px; letter-spacing: .25em; }
+  .stat p { margin-top: .9rem; font-size: 14px; line-height: 1.8; }
+  .small { line-height: 1.9; }
+
+  /* 負責人：照片在上、滿版 */
+  .founder { grid-template-columns: 1fr; gap: 2.25rem; }
+  .founder img { order: -1; width: 100%; max-width: none; aspect-ratio: 4 / 5; object-fit: cover; }
+  .founder__name { font-size: 2.4rem; margin-bottom: .5rem; }
+  .founder__zh { font-size: 14px; margin-bottom: 1.5rem; }
+
+  /* 關於頁資訊欄：負責人名字獨佔一行，不斷字 */
+  .project-meta { gap: 1.25rem 1rem; padding-block: 1.5rem; margin-block: 2.5rem 0; }
+  .project-meta div:first-child { grid-column: 1 / -1; }
+  .project-meta dt { font-size: 10.5px; }
+  .split { gap: 2.5rem; }
+
+  /* 表單 */
+  .form { gap: 1.6rem; }
+  .form label span { font-size: 10.5px; letter-spacing: .2em; margin-bottom: .15rem; }
+  .form input, .form select, .form textarea { padding: .7rem 0; }
+  .form__foot { margin-top: .75rem; }
+  .form__foot .btn { width: 100%; padding: 1.1rem 1rem; }
+  .form > p.full { font-size: 16px; margin-bottom: .5rem !important; }
+
+  /* let's create together */
+  .statement { margin-top: 4rem; }
+  .statement .giant { font-size: 19vw; }
+  .statement .aside { display: block; transform: none; margin: .6rem 0 .9rem; font-size: 1rem; letter-spacing: .08em; }
+
+  /* 聯絡頁 */
+  .contact-grid { gap: 3.5rem; }
+  .contact-list { gap: 1.5rem; }
+  .contact-grid > div { padding-top: 3rem; border-top: 1px solid var(--c-line); }
+  .contact-list .v { font-size: 16px; line-height: 1.7; }
+
+  /* 頁尾：logo 不再壓在文字上，改成上方小標誌 */
+  .site-footer { padding-block: 3.5rem 2.5rem; }
+  .footer-logo { position: static; display: block; width: 72px; height: auto; opacity: .55; margin-bottom: 2.5rem; }
+  .footer-top ul { display: grid; grid-template-columns: repeat(3, max-content); gap: 1rem 2rem; font-size: 13px; }
+  .footer-main { margin-top: 2.75rem; padding-top: 2rem; border-top: 1px solid #222; }
+  .footer-contact .info { gap: .45rem; font-size: 13px; }
+  .copyright { margin-top: 2.5rem; font-size: 11px; line-height: 1.9; color: #666; }
+
+  /* 選單展開 */
+  .nav ul { gap: 1.75rem; padding-top: 1rem; }
+  .nav a { font-size: 26px; }
+}
+
+/* 段落換行時避免最後一行只剩一兩個字（支援的瀏覽器才生效，含新版 iPhone Safari） */
+p { text-wrap: pretty; }
